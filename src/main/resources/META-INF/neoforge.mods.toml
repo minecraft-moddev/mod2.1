@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="MIT"
+
+[[mods]]
+modId="ironforge"
+version="1.0.0"
+displayName="IronForge Armor Systems"
+authors="MetroCraft Studio"
+description='''
+Original NeoForge 1.21.1 armor suite featuring 14 powered suits, 4 primary keybinds + toggles,
+animated JARVIS visor HUD, 108 original JARVIS dialogue lines, Veronica orbital drop,
+satellite scans, House Party drones, mutated boss threats, charging bay auto-recall,
+6-minute unanchored despawn timer, and 10-second arc reactor removal blackout.
+'''
+
+[[dependencies.ironforge]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ironforge]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
